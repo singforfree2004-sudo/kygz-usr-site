@@ -25,17 +25,12 @@
   margin: 0 0 1rem;
 }
 
-.sesame-gallery,
-.sesame-videos {
+.sesame-gallery {
   display: grid;
   gap: clamp(1rem, 2.5vw, 2rem);
 }
 
 .sesame-gallery {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.sesame-videos {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
@@ -44,14 +39,12 @@
 }
 
 .sesame-photo a,
-.sesame-photo img,
-.sesame-videos video {
+.sesame-photo img {
   display: block;
   width: 100%;
 }
 
-.sesame-photo img,
-.sesame-videos video {
+.sesame-photo img {
   aspect-ratio: 16 / 9;
 }
 
@@ -63,24 +56,42 @@
   margin-top: 0.65rem;
 }
 
-.sesame-page #videos {
-  background: var(--paper-2, #f3efe6);
-}
-
-.sesame-videos video {
-  background: #17221d;
-}
-
-@media (max-width: 850px) {
-  .sesame-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 600px) {
   .sesame-entry,
-  .sesame-gallery,
-  .sesame-videos {
+  .sesame-gallery {
     grid-template-columns: 1fr;
   }
+}
+
+.archive-year {
+  border-top: 1px solid var(--line);
+  padding: .6rem 0;
+}
+.archive-year summary {
+  cursor: pointer;
+  color: var(--green);
+  font: 600 clamp(1.5rem, 3vw, 2.2rem) var(--serif);
+  padding: .55rem 0;
+}
+.archive-year .sesame-entry { margin: 1rem 0 1.5rem; }
+.archive-year ul { list-style: none; padding: 0; margin: 0 0 1rem; }
+.archive-year li a {
+  display: grid;
+  grid-template-columns: minmax(7rem, 16%) 1fr auto;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.archive-year li a:hover strong, .archive-year li a:focus strong { text-decoration: underline; }
+.archive-year small, .sesame-stamp { color: var(--green); }
+.festival-day .video-card { display: block; min-width: 0; }
+.festival-day video { display: block; width: 100%; aspect-ratio: 16/9; background: #17221d; }
+.festival-day .sesame-stamp { margin: 0 0 .45rem; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.festival-day .video-caption { display: block; }
+@media (max-width: 600px) {
+  .archive-year li a { grid-template-columns: 1fr auto; gap: .25rem; }
+  .archive-year small { grid-column: 1 / -1; }
 }
