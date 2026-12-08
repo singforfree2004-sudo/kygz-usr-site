@@ -19,6 +19,12 @@
   color: inherit;
 }
 
+.sesame-date {
+  color: var(--green);
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
 .sesame-gallery,
 .sesame-videos {
   display: grid;
