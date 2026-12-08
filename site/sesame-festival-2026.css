@@ -1,0 +1,80 @@
+.sesame-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-bottom: 2rem;
+}
+
+.sesame-entry .video-poster img {
+  object-fit: cover;
+}
+
+.sesame-page .esg-hero-photo img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.sesame-page .esg-hero .text-link {
+  color: inherit;
+}
+
+.sesame-gallery,
+.sesame-videos {
+  display: grid;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.sesame-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.sesame-videos {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sesame-photo {
+  margin: 0;
+}
+
+.sesame-photo a,
+.sesame-photo img,
+.sesame-videos video {
+  display: block;
+  width: 100%;
+}
+
+.sesame-photo img,
+.sesame-videos video {
+  aspect-ratio: 16 / 9;
+}
+
+.sesame-photo img {
+  object-fit: cover;
+}
+
+.sesame-photo figcaption {
+  margin-top: 0.65rem;
+}
+
+.sesame-page #videos {
+  background: var(--paper-2, #f3efe6);
+}
+
+.sesame-videos video {
+  background: #17221d;
+}
+
+@media (max-width: 850px) {
+  .sesame-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .sesame-entry,
+  .sesame-gallery,
+  .sesame-videos {
+    grid-template-columns: 1fr;
+  }
+}
