@@ -59,3 +59,13 @@ Keep YouTube video and channel links in:
 `references/youtube-links.md`
 
 Use YouTube for large videos. Avoid uploading large video files directly to Netlify unless there is a specific reason.
+
+## 2026 西港胡麻節後續補件
+
+本活動沿用 Google Drive「2026西港胡麻節｜影像素材」中的「照片」及「影片」。首頁年表保留同一筆活動，新增影像收在 `site/sesame-festival-2026.html` 的對應日期。
+
+挑圖時優先補足原本看不到的演出、攤位或參與者互動。同一段連拍選一張能看清動作的畫面。核對照片 EXIF 或影片原始拍攝時間，換算臺灣時間後，插入 12 月 5 日或 6 日相鄰的時段。僅能確認日期的素材放在該日末尾，標為「當日紀錄」。日期仍待核對的素材先保留在來源資料夾。
+
+目前封面為 IMG_5367.JPG。12 月 5 日依序使用 IMG_9524.JPG、IMG_9527.JPG、IMG_5363.MOV、IMG_5422.JPG；12 月 6 日依序使用 IMG_9590.JPG、IMG_9593.JPG、IMG_9603.JPG、IMG_5473.MOV。後續更新時把選入的原檔名補進這份紀錄，避免重複收錄。照片沿用 WebP，影片沿用 MP4、封面與原片連結，並同步補中英圖說。
+
+活動背景以市府 10 月 30 日的全季公告及農業局 12 月 5 日的西港場報導為依據，原文連結在成果頁的「胡麻季的最後一站，在後營」。新增報導時核對年份、場次與發布單位，再補上與本次活動有關的資訊。
