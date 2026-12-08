@@ -104,6 +104,8 @@ const storyMapData = {
 };
 
 const body = document.body;
+const pageTitle = document.title;
+const englishPageTitle = document.querySelector('meta[name="title-en"]')?.content;
 body.classList.add('js');
 const toggle = document.querySelector('.lang-toggle');
 const menu = document.querySelector('.menu-toggle');
@@ -159,7 +161,8 @@ function setLanguage(lang) {
     el.setAttribute('aria-label',currentLanguage === 'en' ? el.dataset.labelEn : el.dataset.labelZh);
   });
   const esg = body.classList.contains('esg-page');
-  document.title = currentLanguage === 'en' ? (esg ? 'ESG Partnerships | Inclusive Harmony in Sigang' : 'Inclusive Harmony in Sigang | Local Stories, Shared with the World') : (esg ? 'ESG 合作｜跨樂尬陣' : '跨樂尬陣｜讓西港的故事，被世界聽見');
+  const defaultEnglishTitle = esg ? 'ESG Partnerships | Inclusive Harmony in Sigang' : 'Inclusive Harmony in Sigang | Local Stories, Shared with the World';
+  document.title = currentLanguage === 'en' ? (englishPageTitle || defaultEnglishTitle) : pageTitle;
   renderStoryMap(currentStory);
 }
 let savedLanguage;
